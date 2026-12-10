@@ -4,8 +4,8 @@ compatibility_date = "2023-08-23"
 
 [[d1_databases]]
 binding = "DATABASE"
-database_name = "warp-db"
-database_id = "4ca7dbc7-74ff-42be-9f86-965dfed62ad7"
+database_name = "warpflare"
+database_id = "53ce5b7a-2d57-4249-b1d2-9a2723a030e3"
 
 [triggers]
 crons = [
